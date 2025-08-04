@@ -1,0 +1,31 @@
+/* style.css */
+
+/* Geral */
+body {
+  background-color: #fff8f5;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Título da Página */
+h2 {
+  color: #12c18d;
+  font-weight: bold;
+}
+
+/* Card */
+.card {
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* QR Code */
+#qrcode {
+  margin: 20px auto;
+}
